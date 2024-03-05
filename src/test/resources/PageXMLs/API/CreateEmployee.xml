@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<APIDetails>
+	<URLs>
+		<URL name="Create Employee" url="{Base URL}create" method="POST" />
+	</URLs>
+	<parameters>
+		<parameter name="name" value="Jax" />
+		<parameter name="salary" value="56789" />
+		<parameter name="age" value="32" />
+	</parameters>
+</APIDetails>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pageDetails>
+	<pageElements>
+		<element name="Search Button" findby="css"
+			findbyvalue="div.FPdoLc input.gNO89b" />
+	</pageElements>
+	<pageData>
+		<data name="Search Text" value="Selenium Framework"></data>
+	</pageData>
+</pageDetails>

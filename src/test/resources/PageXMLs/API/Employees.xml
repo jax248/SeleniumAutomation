@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<APIDetails>
+	<URLs>
+		<URL name="Get All Employees" url="{Base URL}employees"
+			method="GET" />
+	</URLs>
+</APIDetails>

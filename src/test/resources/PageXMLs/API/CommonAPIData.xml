@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<APIDetails>
+	<URLs>
+		<URL name="Base URL"
+			url="https://dummy.restapiexample.com/api/v1/" method="GET" />
+	</URLs>
+	<parameters>
+		<parameter name="name" value="Ankur" />
+	</parameters>
+</APIDetails>
+	

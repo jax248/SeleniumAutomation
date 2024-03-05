@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PageDetails>
+	<PageElements>
+		<Element name="Search Box" findby="css"
+			findbyvalue="textarea.gLFyf" />
+		<Element name="Search Button" findby="css"
+			findbyvalue="input.gNO89b" />
+	</PageElements>
+	<PageData>
+		<Data name="Application URL" value="https://www.google.com/" />
+		<Data name="Search Text" value="Selenium" />
+	</PageData>
+</PageDetails>
